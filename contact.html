@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="ta">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Contact Us - Tech Fusion</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f4f4f4;
+    }
+    header {
+      background-color: #222;
+      color: #fff;
+      padding: 15px;
+      text-align: center;
+    }
+    nav a {
+      color: white;
+      margin: 0 10px;
+      text-decoration: none;
+    }
+    nav a:hover {
+      text-decoration: underline;
+    }
+    main {
+      padding: 20px;
+      background: white;
+      max-width: 800px;
+      margin: auto;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+    form {
+      display: flex;
+      flex-direction: column;
+    }
+    label {
+      margin-top: 10px;
+      font-weight: bold;
+    }
+    input, textarea {
+      padding: 10px;
+      margin-top: 5px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+    button {
+      margin-top: 15px;
+      padding: 10px;
+      background-color: #007BFF;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+    button:hover {
+      background-color: #0056b3;
+    }
+    .contact-info {
+      margin-top: 20px;
+      background-color: #f9f9f9;
+      padding: 15px;
+      border-radius: 5px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Tech Fusion</h1>
+    <nav>
+     <a href="tech fusion.html">Home</a>
+            <a href="about.html" class="active">About</a>
+            <a href="service.html">Services</a>
+            <a href="contact.html">Contact</a>
+            <button id="darkModeToggle">🌙</button>
+      
+    </nav>
+  </header>
+
+  <main>
+    <h2>Contact Us</h2>
+    <p>எங்கள் குழுவை தொடர்பு கொள்ள கீழே உள்ள படிவத்தை நிரப்பவும்:</p>
+
+    <form action="mailto:your-email@example.com" method="post" enctype="text/plain">
+      <label for="name">பெயர்:</label>
+      <input type="text" id="name" name="name" placeholder="உங்கள் பெயர்" required>
+
+      <label for="email">மின்னஞ்சல்:</label>
+      <input type="email" id="email" name="email" placeholder="உங்கள் மின்னஞ்சல்" required>
+
+      <label for="message">செய்தி:</label>
+      <textarea id="message" name="message" rows="5" placeholder="உங்கள் செய்தியை உள்ளிடவும்" required></textarea>
+
+      <button type="submit">அனுப்பு</button>
+    </form>
+
+    <div class="contact-info">
+      <h3>எங்களை தொடர்பு கொள்ள</h3>
+      <p><strong>மின்னஞ்சல்:</strong> varathantheepan4444@gnail.com</p>
+      <p><strong>தொலைபேசி:</strong> +94 76 668 1027</p>
+      <p><strong>முகவரி:</strong> Kadduvan West, Tellipalai.</p>
+    </div>
+  </main>
+
+</body>
+</html>

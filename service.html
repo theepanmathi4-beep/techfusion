@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="ta">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Services - Tech Fusion</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <div class="logo">⚡ Tech Fusion</div>
+    <nav>
+       <a href="tech fusion.html">Home</a>
+            <a href="about.html" class="active">About</a>
+            <a href="service.html">Services</a>
+            <a href="contact.html">Contact</a>
+            <button id="darkModeToggle">🌙</button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="services">
+      <h1>Our Services</h1>
+      <div class="services-container">
+        <div class="service-card" data-service="webdev">
+          <img src="web-dev.jpg" alt="Web Development">
+          <h3>Web Development</h3>
+          <p>Modern web practices, performance, accessibility, and best tools.</p>
+          <button class="open-resources">Resources</button>
+        </div>
+
+        <div class="service-card" data-service="appdev">
+          <img src="app-dev.jpg" alt="App Development">
+          <h3>App Development</h3>
+          <p>Mobile apps for Android & iOS.</p>
+          <button class="open-resources">Resources</button>
+        </div>
+
+        <div class="service-card" data-service="ai">
+          <img src="ai-service.jpg" alt="AI Solutions">
+          <h3>AI Solutions</h3>
+          <p>Automation, models and data engineering.</p>
+          <button class="open-resources">Resources</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Modal -->
+  <div id="resourceModal" class="modal" aria-hidden="true" role="dialog" aria-labelledby="modalTitle">
+    <div class="modal-content" role="document">
+      <button id="closeModal" class="modal-close" aria-label="Close">&times;</button>
+      <h2 id="modalTitle">Resources — <span id="serviceName">Web Development</span></h2>
+
+      <div class="tabs">
+        <button class="tab-btn active" data-tab="videos">Videos</button>
+        <button class="tab-btn" data-tab="ppts">PPTs</button>
+      </div>
+
+      <div class="tab-panels">
+        <div id="videos" class="tab-panel active">
+          <!-- Video items injected by JS -->
+          <div class="video-grid" id="videoGrid"></div>
+        </div>
+
+        <div id="ppts" class="tab-panel">
+          <!-- PPT items injected by JS -->
+          <div class="ppt-list" id="pptList"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="modalBackdrop" class="backdrop" hidden></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="ta">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tech Fusion - Web Development Resources</title>
+    
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f6f9;
+            margin: 0;
+            padding: 0;
+            color: #333;
+        }
+        header {
+            background-color: #1f2937;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        h1 {
+            margin: 0;
+        }
+        .content {
+            padding: 20px;
+            max-width: 1000px;
+            margin: auto;
+        }
+        .section {
+            margin-bottom: 40px;
+        }
+        .videos, .ppt-files {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 20px;
+        }
+        iframe {
+            width: 100%;
+            height: 200px;
+            border-radius: 10px;
+            border: none;
+        }
+        .ppt-container iframe {
+            height: 400px;
+        }
+        h2 {
+            color: #1f2937;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Web Development - வழிகாட்டல் வீடியோக்கள் & PPT</h1>
+</header>
+
+<div class="content">
+
+    <!-- Video Section -->
+    <div class="section">
+        <h2>🎥 நவீன வலைப்பக்கம் உருவாக்கும் வழிகாட்டல் வீடியோக்கள்</h2>
+        <div class="videos">
+            <iframe src="https://www.youtube.com/embed/3JluqTojuME" title="Responsive Web Design"></iframe>
+            <iframe src="https://www.youtube.com/embed/kUMe1FH4CHE" title="HTML & CSS Crash Course"></iframe>
+            <iframe src="https://www.youtube.com/embed/Q33KBiDriJY" title="JavaScript Basics"></iframe>
+        </div>
+    </div>
+
+
+
+  <!DOCTYPE html>
+<html lang="ta">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>App Development - Modern Methods</title>
+  
+</head>
+<body>
+
+<header>
+  <h1>📱 App Development - Modern Methods</h1>
+</header>
+
+<section class="section">
+  <h2>🎥 வழிகாட்டல் வீடியோக்கள்</h2>
+  <div class="video-container">
+    <!-- Video 1 -->
+    <iframe width="300" height="200" 
+      src="https://www.youtube.com/embed/Ke90Tje7VS0" 
+      title="React Native App Development" 
+      frameborder="0" allowfullscreen>
+    </iframe>
+
+    <!-- Video 2 -->
+    <iframe width="300" height="200" 
+      src="https://www.youtube.com/embed/WGJJIrtnfpk" 
+      title="Flutter App Development" 
+      frameborder="0" allowfullscreen>
+    </iframe>
+
+    <!-- Video 3 -->
+    <iframe width="300" height="200" 
+      src="https://www.youtube.com/embed/fis26HvvDII" 
+      title="Modern Mobile App UI/UX" 
+      frameborder="0" allowfullscreen>
+    </iframe>
+  </div>
+</section>
+
+
+<!DOCTYPE html>
+<html lang="ta">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Services - AI Solutions Videos</title>
+<style>
+  body { font-family: Arial, sans-serif; background: #f8f9fa; margin:0; }
+  .services-container { display: flex; gap: 20px; flex-wrap: wrap; padding: 20px; justify-content: center; }
+  .service-card { background: #fff; border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.1); width: 320px; padding: 16px; text-align: center; }
+  .service-card img { width: 100%; height: 180px; object-fit: cover; border-radius: 8px; }
+  .service-card h3 { margin: 16px 0 8px; }
+  .service-card p { color: #555; }
+  .service-card button { margin-top: 12px; background: #007bff; color: white; border: none; padding: 10px 14px; border-radius: 8px; cursor: pointer; font-weight: bold; }
+
+  /* Modal styles */
+  #modalBackdrop {
+    display: none; position: fixed; inset: 0; background: rgba(0,0,0,0.5); z-index: 999;
+  }
+  #videoModal {
+    display: none; position: fixed; top: 50%; left: 50%;
+    transform: translate(-50%, -50%);
+    background: white; max-width: 900px; width: 90%; max-height: 80vh;
+    overflow-y: auto; border-radius: 12px; box-shadow: 0 12px 40px rgba(0,0,0,0.3);
+    padding: 20px; z-index: 1000;
+  }
+  #videoModal header {
+    display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px;
+  }
+  #videoModal header h2 { margin: 0; font-size: 1.3rem; }
+  #videoModal header button {
+    background: transparent; border: none; font-size: 28px; cursor: pointer; line-height: 1;
+  }
+  .video-list { display: grid; grid-template-columns: repeat(auto-fit,minmax(260px,1fr)); gap: 18px; }
+  .video-card {
+    background: #f9f9f9; border-radius: 10px; box-shadow: 0 1px 6px rgba(0,0,0,0.1);
+    overflow: hidden; cursor: pointer;
+  }
+  .video-thumb {
+    width: 100%; height: 160px; background-position: center; background-size: cover;
+    position: relative;
+  }
+  .video-thumb::after {
+    content: "▶"; position: absolute; font-size: 40px; color: rgba(255,255,255,0.9);
+    top: 50%; left: 50%; transform: translate(-50%, -50%);
+    text-shadow: 0 0 8px rgba(0,0,0,0.5);
+  }
+  .video-title {
+    padding: 10px 12px; font-weight: 600; font-size: 1rem; color: #333;
+  }
+  iframe {
+    width: 100%; height: 160px; border: none; border-radius: 8px;
+  }
+</style>
+</head>
+<body>
+
+<div class="services-container">
+  <div class="service-card" data-service="ai">
+    <img src="ai-service.jpg" alt="AI Solutions" />
+    <h3>AI Solutions</h3>
+    <p>கற்பித்தல் வீடியோக்கள் & Tutorials</p>
+    <button class="open-video-modal">Open Videos</button>
+  </div>
+</div>
+
+<!-- Modal + backdrop -->
+<div id="modalBackdrop"></div>
+<div id="videoModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <header>
+    <h2 id="modalTitle">AI Solutions Videos</h2>
+    <button id="closeModal" aria-label="Close Modal">&times;</button>
+  </header>
+  <div class="video-list" id="videoList">
+    <!-- JS மூலம் வீடியோக்கள் ஏற்றப்படும் -->
+  </div>
+</div>
+
+<script>
+  // வீடியோ பட்டியல் (YouTube IDs மற்றும் தலைப்புகள்)
+  const aiVideos = [
+    { id: "JMUxmLyrhSk", title: "AI Introduction | Artificial Intelligence Basics" },
+    { id: "rZs54CNxTUw", title: "Machine Learning Crash Course | AI Tutorial" },
+    { id: "9jB_Eo8iLp8", title: "Deep Learning Explained in Tamil" },
+    { id: "9xFnHjKRFcs", title: "AI Automation & Applications Overview" },
+    { id: "8qZrNpa3vGs", title: "Natural Language Processing Basics" }
+  ];
+
+  const modal = document.getElementById("videoModal");
+  const backdrop = document.getElementById("modalBackdrop");
+  const videoList = document.getElementById("videoList");
+  const closeBtn = document.getElementById("closeModal");
+  const openBtns = document.querySelectorAll(".open-video-modal");
+
+  // வீடியோ கார்டு உருவாக்கும் செயலி (lazy-load iframe on click)
+  function createVideoCard(video) {
+    const card = document.createElement("div");
+    card.className = "video-card";
+
+    const thumb = document.createElement("div");
+    thumb.className = "video-thumb";
+    thumb.style.backgroundImage = "https://img.youtube.com/vi/${video.id}/hqdefault.jpg"
+    card.appendChild(thumb);
+
+    const title = document.createElement("div");
+    title.className = "video-title";
+    title.textContent = video.title;
+    card.appendChild(title);
+
+    // கிளிக் செய்தால் iframe ஏற்றும்
+    thumb.addEventListener("click", () => {
+      const iframe = document.createElement("iframe");
+      iframe.src = "https://www.youtube.com/embed/${video.id}?autoplay=1&rel=0"
+      iframe.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture";
+      iframe.allowFullscreen = true;
+      iframe.title = video.title;
+
+      card.replaceChild(iframe, thumb);
+    });
+
+    return card;
+  }
+
+  // modal திறக்கும் போது வீடியோக்கள் ஏற்றுதல்
+  function openModal() {
+    videoList.innerHTML = "";
+    aiVideos.forEach(video => {
+      videoList.appendChild(createVideoCard(video));
+    });
+    modal.style.display = "block";
+    backdrop.style.display = "block";
+  }
+
+  function closeModalFunc() {
+    modal.style.display = "none";
+    backdrop.style.display = "none";
+    videoList.innerHTML = "";  // iframe-களை அகற்று, வீடியோ நிறுத்தவும்
+  }
+
+  // open modal button
+  openBtns.forEach(btn => {
+    btn.addEventListener("click", openModal);
+  });
+
+  // close modal events
+  closeBtn.addEventListener("click", closeModalFunc);
+  backdrop.addEventListener("click", closeModalFunc);
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape") closeModalFunc();
+  });
+</script>
+
+</body>
+</html>
+
+</body>
+</html>
+ <!-- Footer -->
+    <footer>
+        <p>© 2025 Tech Fusion | All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
